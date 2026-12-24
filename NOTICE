@@ -1,0 +1,6 @@
+This project is a modified version of interactive-coding-challenges
+Copyright 2015 Donne Martin, licensed under the Apache License 2.0 (see LICENSE).
+https://github.com/donnemartin/interactive-coding-challenges
+
+Modifications (Harpreet Singh, 2026): solutions extracted into per-topic files, new README and diagrams.
+Original image sources are credited in the upstream README.
